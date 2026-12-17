@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head><title>Simple Calculator</title></head>
+<body>
+<h2>Simple Calculator</h2>
+<input type="number" id="a" placeholder="First number">
+<input type="number" id="b" placeholder="Second number">
+<button onclick="calculate('+')">Add</button>
+<button onclick="calculate('-')">Subtract</button>
+<button onclick="calculate('*')">Multiply</button>
+<button onclick="calculate('/')">Divide</button>
+<p id="result"></p>
+<script>
+function calculate(operator) {
+  let aText = document.getElementById("a").value;
+  let bText = document.getElementById("b").value;
+  let a = Number(aText);
+  let b = Number(bText);
+  let answer;
+ 
+  if (aText === "" || bText === "") {
+    document.getElementById("result").innerHTML = "Enter both numbers.";
+    return;
+  }
+ 
+  if (operator === "+") answer = a + b;
+  else if (operator === "-") answer = a - b;
+  else if (operator === "*") answer = a * b;
+  else if (operator === "/" && b !== 0) answer = a / b;
+  else {
+    document.getElementById("result").innerHTML = "Cannot divide by zero.";
+    return;
+  }
+  document.getElementById("result").innerHTML = "Result: " + answer;
+}
+</script>
+</body>
+</html>
+

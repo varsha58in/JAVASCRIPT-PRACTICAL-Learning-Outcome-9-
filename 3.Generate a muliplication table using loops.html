@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head><title>Multiplication Table</title></head>
+<body>
+<h2>Multiplication Table</h2>
+<label>Enter a number: </label>
+<input type="number" id="num">
+<button onclick="makeTable()">Show Table</button>
+<div id="table"></div>
+<script>
+function makeTable() {
+  let n = Number(document.getElementById("num").value);
+  if (document.getElementById("num").value === "") {
+    document.getElementById("table").innerHTML = "Please enter a number.";
+    return;
+  }
+ 
+  let result = "";
+  for (let i = 1; i <= 10; i++) {
+    result += n + " x " + i + " = " + (n * i) + "<br>";
+  }
+document.getElementById("table").innerHTML = result;
+}
+</script>
+</body>
+</html>

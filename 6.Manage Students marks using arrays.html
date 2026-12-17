@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head><title>Array of Marks</title></head>
+<body>
+<h2>Student Marks</h2>
+<p id="result"></p>
+<script>
+let marks = [78, 85, 90, 82, 75];
+let total = 0;
+ for (let i = 0; i < marks.length; i++) {
+  total = total + marks[i];
+}
+ 
+let average = total / marks.length;
+marks.push(88);
+ 
+document.getElementById("result").innerHTML =
+  "Marks: " + marks.join(", ") + "<br>" +
+  "Total of first five marks: " + total + "<br>" +
+  "Average: " + average.toFixed(2) + "<br>" +
+  "Array length after adding one mark: " + marks.length;
+</script>
+</body>
+</html>
+

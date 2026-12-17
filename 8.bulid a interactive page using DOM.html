@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head><title>DOM Example</title></head>
+<body>
+<h2 id="heading">Welcome to COPA</h2>
+<p id="message">Click the button to change this page.</p>
+<button onclick="changePage()">Change Content</button>
+<script>
+function changePage() {
+  document.getElementById("heading").innerHTML = "JavaScript is Interactive!";
+  document.getElementById("message").innerHTML =
+    "The content of this page has been changed using the DOM.";
+  document.getElementById("heading").style.color = "blue";
+}
+</script>
+</body>
+</html>

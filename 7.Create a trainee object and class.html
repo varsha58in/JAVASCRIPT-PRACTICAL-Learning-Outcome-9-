@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head><title>Object and Class</title></head>
+<body>
+<h2>Trainee Record</h2>
+<p id="result"></p>
+<script>
+class Trainee {
+  constructor(name, trade, marks) {
+    this.name = name;
+    this.trade = trade;
+    this.marks = marks;
+  }
+ 
+  display() {
+    return "Name: " + this.name + "<br>" +
+           "Trade: " + this.trade + "<br>" +
+           "Marks: " + this.marks;
+  }
+}
+ 
+let trainee1 = new Trainee("Anita", "COPA", 86);
+document.getElementById("result").innerHTML = trainee1.display();
+</script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head><title>Date and Image</title></head>
+<body>
+<h2>Date, Time and Image</h2>
+<p id="date"></p>
+<p id="math"></p>
+<img id="photo" src="computer.jpg" alt="Computer" width="250">
+<script>
+let today = new Date();
+document.getElementById("date").innerHTML =
+  "Current date and time: " + today.toLocaleString();
+document.getElementById("math").innerHTML =
+  "Square root of 81: " + Math.sqrt(81) + "<br>" +
+  "Random number: " + Math.floor(Math.random() * 10) + 1;
+ 
+document.getElementById("photo").alt = "COPA computer system";
+</script>
+</body>
+</html>
+
+ 
